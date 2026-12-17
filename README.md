@@ -111,6 +111,7 @@ Findings and Suggestions
 Conclusion
 Annexures (interview schedule, observation checklist, glossary)
 References
+View Full Project Report [https://github.com/SaiShivanadhChowdary/A-Study-of-Fruit-Auction-In-APMC-Nagpur/blob/00e1f543a4ee88e4d60b94b08da8c92c463207ab/APMC%20(1).pdf](url)
 🎓 Academic Details
 	
 Author	Cheekati Sai Sivanadh
